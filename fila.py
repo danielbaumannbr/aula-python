@@ -16,5 +16,12 @@ while opcao!="0":
         senha=f"SENHA--{contador:03d}"
         fila.append(senha)
         print("\n",senha, "adicionada à fila.")
+    elif opcao=="2":
+        if len(fila)>0:
+          atendendo=fila.popleft()
+          print("Chamando ",atendendo)
+        else:
+          print("Nenhuma pessoa na fila")  
+
    
 
