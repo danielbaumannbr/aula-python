@@ -22,6 +22,17 @@ while opcao!="0":
           print("Chamando ",atendendo)
         else:
           print("Nenhuma pessoa na fila")  
-
+    elif opcao=="3":      
+        if len(fila)>0:
+          print("Fila Atual:")
+          for i,senha in enumerate(fila,start=1):
+            print(i,"-",senha)
+        else:
+          print("Nenhuma pessoa na fila") 
+    elif opcao=="0":
+      print("Encerrando o programa") 
+      break
+    else:
+      print("Opção inválida.")  
    
 
